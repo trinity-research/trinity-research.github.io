@@ -13,7 +13,7 @@
       "access": "Official public HTML returned HTTP 200 by ordinary HTTPS GET.",
       "reuseDecision": "Brief original paraphrases of factual habitat observations, with attribution and original link. No report artwork, photographs, or full article republished.",
       "verification": "Publication date and habitat limitations checked against the downloaded article. Early-October capability figures remain dated to that period, not the retrieval date.",
-      "lastAutomaticCheckAt": "2026-12-07T08:53:22.224Z"
+      "lastAutomaticCheckAt": "2026-12-07T23:14:12.375Z"
     },
     {
       "id": "fhsu-kwec-sightings",
@@ -36,7 +36,7 @@
       "status": "awaiting-current-season-aerial-report",
       "access": "Official survey index returned HTTP 200 by ordinary HTTPS GET.",
       "verification": "Newest season heading is 2025-26; newest listed report is Early January 2026. No 2026-27 aerial report was located.",
-      "lastAutomaticCheckAt": "2026-12-07T08:53:23.365Z"
+      "lastAutomaticCheckAt": "2026-12-07T23:14:13.513Z"
     }
   ],
   "reports": [
