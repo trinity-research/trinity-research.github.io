@@ -18,7 +18,7 @@
       "verification": "Automatically parsed with date, schema, units, missing-value and count-reconciliation checks.",
       "linkBehavior": "Live viewer defaults to the latest survey; it is not an immutable report archive.",
       "lastReportSha256": "97ed6873e0a87c97e3653dc951e93567b62e83148e0272cfd1f060a95b97b5d6",
-      "lastAutomaticCheckAt": "2026-12-10T09:56:34.644Z"
+      "lastAutomaticCheckAt": "2026-12-11T03:22:50.421Z"
     }
   ],
   "reports": [

@@ -19,14 +19,14 @@
       "cadence": "Agency describes weekly staff surveys during fall through spring migration.",
       "verification": "Automatically parsed with date, schema, units, missing-value and count-reconciliation checks.",
       "lastReportSha256": "ca1d59600dd664650725d928fcee9285be9a66313253134ef269cc8ef0e38150",
-      "lastAutomaticCheckAt": "2026-12-10T09:56:26.783Z"
+      "lastAutomaticCheckAt": "2026-12-11T03:22:43.383Z"
     },
     {
       "id": "iowa-dnr-migration",
       "name": "Iowa Department of Natural Resources",
       "indexUrl": "https://www.iowadnr.gov/things-do/hunting-trapping/types-hunting-trapping/migratory-game-bird-hunting/waterfowl-migration-survey",
       "reportUrl": "https://www.iowadnr.gov/media/10111/download?inline",
-      "retrievedAt": "2026-12-10T09:56:28.134Z",
+      "retrievedAt": "2026-12-11T03:22:44.392Z",
       "documentSha256": "4332fd5bf50ced80fb84684be66c597e5a252f35ef6df2cf5c76daed25bb67b9",
       "access": "Public official PDF, successfully downloaded. Newest report linked by the migration-survey page at retrieval.",
       "termsUrl": "https://www.iowa.gov/policies",
@@ -34,7 +34,7 @@
       "cadence": "Fall weekly reports; the index lists reports for weeks ending September 4 through October 30, 2026.",
       "verification": "Automatically parsed with date, schema, units, missing-value and count-reconciliation checks.",
       "lastReportSha256": "4332fd5bf50ced80fb84684be66c597e5a252f35ef6df2cf5c76daed25bb67b9",
-      "lastAutomaticCheckAt": "2026-12-10T09:56:28.015Z"
+      "lastAutomaticCheckAt": "2026-12-11T03:22:44.303Z"
     }
   ],
   "reports": [
@@ -749,7 +749,7 @@
         "At least one area lacks a current or previous observation. Total changes are not a matched-site comparison; missing values are not zero.",
         "Ducks and geese remain separate groups; species-change percentages are not counts."
       ],
-      "checkedAt": "2026-12-10T09:56:28.134Z"
+      "checkedAt": "2026-12-11T03:22:44.392Z"
     }
   ]
 }
