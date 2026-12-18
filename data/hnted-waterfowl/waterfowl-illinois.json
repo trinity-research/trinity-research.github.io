@@ -31,7 +31,7 @@
       "reuseDecision": "Extracted factual table values with source attribution and links; no report artwork, university logo, or original PDF republished. No blanket open licence is asserted.",
       "verification": "Automatically parsed with date, schema, units, missing-value and count-reconciliation checks.",
       "lastReportSha256": "01197989aaae0c9d6b181ba4e6705818c7fc6c19507756cc4af78e4d48865bd7",
-      "lastAutomaticCheckAt": "2026-12-17T21:28:53.766Z"
+      "lastAutomaticCheckAt": "2026-12-18T00:58:21.962Z"
     }
   ],
   "reports": [
