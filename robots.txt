@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /hnted/
+Disallow: /signals.html
+Disallow: /feed.xml
 
 Sitemap: https://trinity-research.com/sitemap.xml
