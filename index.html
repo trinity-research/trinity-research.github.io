@@ -276,10 +276,10 @@
   <main id="top">
     <section class="hero">
       <div class="container">
-        <p class="eyebrow">Trinity Research LLC · Live Runtime Protection (v2.2.10)</p>
+        <p class="eyebrow">Trinity Research LLC · Live Runtime Protection (v2.3.1)</p>
         <h1>Stop runaway AI agents—without giving up control of your data.</h1>
         <p class="hero-lead">
-          A sub-millisecond policy firewall, behavioral loop circuit breaker, and Ed25519 audit recorder for <strong>Claude Code, Cursor, Claude Desktop, Codex, Antigravity, and any MCP agent</strong>. Deploy over zero-payload-retention TLS, enforce strict zero-egress (<code>--opaque-only</code>), or run inside your own VPC Docker container.
+          A sub-millisecond policy firewall, single-agent &amp; collective swarm circuit breaker (<code>--swarm-id</code>), single-use human approval gate, duplicate-mutation guard, and Ed25519 audit recorder for <strong>Claude Code, Cursor, Claude Desktop, Codex, Antigravity, cloud agents, and any MCP server</strong>. Deploy over zero-payload-retention TLS, enforce strict zero-egress (<code>--opaque-only</code>), or run inside your own VPC Docker container.
         </p>
         <div class="hero-actions">
           <a href="#pilot" class="btn btn-primary">Start a Shadow Mode Pilot</a>
@@ -435,7 +435,7 @@
           <p class="eyebrow">3 Deployment Tiers · 1 Zero-Dependency Thin Client</p>
           <h2>Pick the exact data boundary your security team requires—per workflow.</h2>
           <p>
-            Install one zero-dependency Node.js 22+ client (<code>trinity-guard</code> v2.2.10) for universal stdio MCP wrapping (Cursor, Claude Desktop, Codex, Antigravity) or native Claude Code hooks, and keep every workstation updated via one SHA-256-verified command (<code>node bin/trinity-init.mjs update</code>).
+            Install one zero-dependency Node.js 22+ client (<code>trinity-guard</code> v2.3.1) for universal stdio MCP wrapping (Cursor, Claude Desktop, Codex, Antigravity), native Claude Code hooks, or cloud/headless HTTP MCP gateways (<code>bin/trinity-http-gateway.mjs</code> &amp; SDK middleware), and keep every host updated via one SHA-256-verified command (<code>node bin/trinity-init.mjs update</code>).
           </p>
         </div>
 
@@ -446,7 +446,7 @@
             <p>Connects to <code>POST /v1/guard/evaluate</code> over transient <strong>zero-payload-retention TLS</strong>. Enforces Markdown policy rules, returns self-correcting agent coaching, and halts runaway loops in under 1 ms.</p>
             <ul class="clean-list">
               <li>Evaluated strictly in memory—zero payloads saved to disk, DB, or dashboards</li>
-              <li>Raw chat prompts are not transmitted by default</li>
+              <li>Exact-call single-use human approval hashes + duplicate-mutation guard</li>
               <li>Offline-verifiable Ed25519 receipts + Slack/Teams/Discord alerts</li>
             </ul>
           </article>
@@ -457,8 +457,8 @@
             <p>Built for sensitive REPLs, production databases, and regulated teams. <strong>Zero tool names, arguments, file paths, or prompts</strong> leave your machine—only locally salted 16-hex HMAC tokens.</p>
             <ul class="clean-list">
               <li><code>POST /v1/guard/evaluate-opaque</code> rejects any plaintext field with HTTP 422</li>
-              <li>Stops 2-, 3-, and 4-step oscillating loops &amp; drift blindfolded</li>
-              <li>Preserved automatically across <code>wrap-mcp</code> re-runs</li>
+              <li>Halts stalled single agents &amp; multi-agent swarms (<code>--swarm-id</code>) blindfolded</li>
+              <li>Zero-egress duplicate-mutation guard (<code>af_</code> salted fingerprint)</li>
             </ul>
           </article>
 
@@ -562,6 +562,15 @@ local_hmac: HMAC(customer_salt, "write|edit|...ledger.py|error")</pre>
             </tbody>
           </table>
         </div>
+
+        <div class="card" style="margin-top:24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;border-left:4px solid var(--accent);">
+          <div style="max-width:720px;">
+            <p class="layer-tag" style="margin-bottom:6px;">New Case Study &middot; Dec 2026</p>
+            <h3 style="margin-bottom:6px;">EIM1-Class Autonomous Drift &amp; Runaway Swarm Containment</h3>
+            <p style="margin:0;">Zero-hindsight loop halting at Step 17 with <strong>0 plaintext bytes</strong> in <code>--opaque-only</code> mode, <strong>0 / 45</strong> false halts across a healthy 10-agent parallel coding swarm under <code>--swarm-id</code>, and live Claude Code hook enforcement with 100% Ed25519 receipt verification.</p>
+          </div>
+          <a href="case-study-eim1.html" class="btn btn-secondary">Read Technical Case Study &rarr;</a>
+        </div>
       </div>
     </section>
 
@@ -662,7 +671,7 @@ local_hmac: HMAC(customer_salt, "write|edit|...ledger.py|error")</pre>
   <footer class="site-footer">
     <div class="container footer-inner">
       <div><strong>Trinity Research LLC</strong> &middot; Runtime Firewall &amp; Zero-Egress Protection for Autonomous AI Agents</div>
-      <div><a href="slssm-01.html">EDMD Research</a> &middot; <a href="https://api.trinity-research.com/install" target="_blank" rel="noopener">Install</a> &middot; <a href="https://api.trinity-research.com/dashboard" target="_blank" rel="noopener">Live Impact</a> &middot; <a href="https://api.trinity-research.com/portal" target="_blank" rel="noopener">Portal</a> &middot; <a href="mailto:pilots@trinity-research.com">pilots@trinity-research.com</a></div>
+      <div><a href="case-study-eim1.html">EIM1 Case Study</a> &middot; <a href="slssm-01.html">EDMD Research</a> &middot; <a href="llms.txt">llms.txt</a> &middot; <a href="https://api.trinity-research.com/install" target="_blank" rel="noopener">Install</a> &middot; <a href="https://api.trinity-research.com/dashboard" target="_blank" rel="noopener">Live Impact</a> &middot; <a href="https://api.trinity-research.com/portal" target="_blank" rel="noopener">Portal</a> &middot; <a href="mailto:pilots@trinity-research.com">pilots@trinity-research.com</a></div>
     </div>
   </footer>
 
