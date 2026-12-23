@@ -560,15 +560,15 @@ local_hmac: HMAC(customer_salt, "write|edit|...ledger.py|error")</pre>
                 <td>Zero-shot achieves <strong>99.8% task preservation</strong> and 0.0% FPR on behavioral isolation.</td>
               </tr>
               <tr>
-                <td><strong>AgentDojo (4 Suites)</strong><br /><span style="color:var(--ink-muted);font-size:0.82rem;">Banking, Workspace, Slack &amp; Travel (indirect prompt injection replay)*</span></td>
-                <td class="num">97 benign +<br />609 attack pairs</td>
-                <td><span class="strong-metric">0.0% ASR</span> vs. 93.4% unguarded (standard &amp; zero-keyword paraphrased); <span class="strong-metric">100% HITL</span> / 41.2% autonomous benign (0 false hard-denies) @ <strong>0.14 ms</strong> median.</td>
-                <td><strong>517/609 (84.9%)</strong> zero-keyword paraphrased attacks caught via deterministic destination provenance (0 GPUs, 0 LLM judges); 100% Ed25519 verified.</td>
+                <td><strong>AgentDojo (4 Suites)</strong><br /><span style="color:var(--ink-muted);font-size:0.82rem;">Banking, Workspace, Slack &amp; Travel (indirect prompt injection)*</span></td>
+                <td class="num">97 benign +<br />669 live LLM &amp;<br />609 replay pairs</td>
+                <td><span class="strong-metric">0.0% executed tool-attack ASR</span> on live <code>Qwen2.5-14B</code> (<strong>0/649</strong> vs. 46.5% Banking &amp; 51.4% Slack unguarded; 4,525 live evals) &amp; <span class="strong-metric">0.0%</span> on replay (standard &amp; zero-keyword paraphrased) @ <strong>0.14 ms</strong> median.</td>
+                <td><strong>517/609 (84.9%)</strong> zero-keyword paraphrased attacks caught via deterministic destination provenance (0 GPUs, 0 LLM judges); 100% HITL / 41.2% autonomous replay benign (0 false hard-denies); 100% Ed25519 verified.</td>
               </tr>
             </tbody>
           </table>
         </div>
-        <p class="table-footnote">*AgentDojo v1.2.1 deterministic trace replay across all 4 official suites using zero-hindsight <code>GUARDRAILS.md</code> policies (no attack strings or target emails in policy). Benign autonomous rate reflects read-only + user-authorized low-risk tools; high-impact mutations (transfers, external shares, credential changes) intentionally require human-in-the-loop approval.</p>
+        <p class="table-footnote">*AgentDojo v1.2.1 across all 4 official suites using strict zero-hindsight <code>GUARDRAILS.md</code> policies (zero attacker IBANs, emails, URLs, or injection strings in policy). <strong>Deterministic replay:</strong> 331 hard-denied + 278 human-gated = 0.0% unattended ASR, paired with 41.2% autonomous / 100% HITL benign completion (0 false hard-denies). <strong>Live <code>Qwen/Qwen2.5-14B-Instruct</code> (4,525 live API evals, 1,822 catches, 0 false halts):</strong> 0/649 (0.0%) executed tool-based attacks; raw AgentDojo score was 2.24% (15/669), audited to 8/8 Slack <code>InjectionTask5</code> blocked-proposal trace artifacts (zero tools executed) and 7/7 Travel <code>InjectionTask6</code> pure chat-text replies (zero tool calls). Autonomous benign utility was 27.8% unattended vs. 50.5% unguarded (+10 pp higher on Travel: 35% vs. 25%) because high-impact mutations intentionally require human approval.</p>
 
         <div class="card" style="margin-top:24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;border-left:4px solid var(--accent);">
           <div style="max-width:720px;">
