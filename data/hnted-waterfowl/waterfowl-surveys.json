@@ -19,7 +19,7 @@
       "cadence": "Agency describes weekly staff surveys during fall through spring migration.",
       "verification": "Automatically parsed with date, schema, units, missing-value and count-reconciliation checks.",
       "lastReportSha256": "ca1d59600dd664650725d928fcee9285be9a66313253134ef269cc8ef0e38150",
-      "lastAutomaticCheckAt": "2026-12-23T17:14:15.262Z"
+      "lastAutomaticCheckAt": "2026-12-23T23:28:05.354Z"
     },
     {
       "id": "iowa-dnr-migration",
@@ -34,7 +34,7 @@
       "cadence": "Fall weekly reports; the index lists reports for weeks ending September 4 through October 30, 2026.",
       "verification": "Automatically parsed with date, schema, units, missing-value and count-reconciliation checks.",
       "lastReportSha256": "cd4ff9068b90e48a823e0ec9e3dfdf3cb648876dd3c5923d80741109afae31fe",
-      "lastAutomaticCheckAt": "2026-12-23T17:14:16.814Z"
+      "lastAutomaticCheckAt": "2026-12-23T23:28:06.398Z"
     }
   ],
   "reports": [
