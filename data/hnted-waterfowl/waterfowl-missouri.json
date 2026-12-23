@@ -8,8 +8,8 @@
       "name": "Missouri Department of Conservation",
       "indexUrl": "https://mdc12.mdc.mo.gov/Applications/publicreportviewer?listFor=WaterFowl&reporttitle=Waterfowl+Hunting+Information",
       "reportUrl": "https://mdc12.mdc.mo.gov/Applications/PublicReportViewer/ReportView/ReportViewer.aspx?report=400",
-      "retrievedAt": "2026-12-10T09:56:34.739Z",
-      "documentSha256": "97ed6873e0a87c97e3653dc951e93567b62e83148e0272cfd1f060a95b97b5d6",
+      "retrievedAt": "2026-12-23T02:53:02.508Z",
+      "documentSha256": "cd17ea5017ce1ebaf33aaa2fb8a857745205dbe5f2196922fb812e077a60e98e",
       "csvSha256": "db2099b3e7df59b0709e4245e88af796bc59d6c35085c0f4cb88fc86a342fda5",
       "htmlSha256": "c4276ada1460a000a39d4b3244535d49652f5f5e1a4a947687b4204020967894",
       "access": "Public report 400 and its exposed PDF/CSV exports downloaded successfully.",
@@ -17,21 +17,21 @@
       "reuseDecision": "Factual numeric observations with attribution and source link; original report artwork and full files remain local. No blanket open-data licence asserted.",
       "verification": "Automatically parsed with date, schema, units, missing-value and count-reconciliation checks.",
       "linkBehavior": "Live viewer defaults to the latest survey; it is not an immutable report archive.",
-      "lastReportSha256": "97ed6873e0a87c97e3653dc951e93567b62e83148e0272cfd1f060a95b97b5d6",
-      "lastAutomaticCheckAt": "2026-12-22T09:30:04.046Z"
+      "lastReportSha256": "cd17ea5017ce1ebaf33aaa2fb8a857745205dbe5f2196922fb812e077a60e98e",
+      "lastAutomaticCheckAt": "2026-12-23T02:53:02.440Z"
     }
   ],
   "reports": [
     {
-      "id": "missouri-2026-11-23",
+      "id": "missouri-2026-12-21",
       "sourceId": "mdc-waterfowl-counts",
       "type": "survey-counts",
       "title": "Missouri coordinated waterfowl survey",
-      "reportDate": "2026-11-23",
+      "reportDate": "2026-12-21",
       "datePrecision": "agency-survey-week-label",
       "observationPeriod": {
-        "start": "2026-11-17",
-        "end": "2026-11-23",
+        "start": "2026-12-21",
+        "end": "2026-12-22",
         "datesVaryByArea": true
       },
       "referenceStates": [
@@ -42,73 +42,73 @@
         "kind": "aggregate-survey-areas",
         "name": "Missouri surveyed conservation areas and refuges",
         "state": "MO",
-        "description": "20 listed conservation areas and refuges; not a census of every wetland or duck in Missouri.",
+        "description": "17 listed conservation areas and refuges; not a census of every wetland or duck in Missouri.",
         "marker": null,
         "surveyGeometry": null
       },
       "method": "Coordinated waterfowl estimates from conservation-area wetlands and national wildlife refuges, approximately fortnightly during the season.",
       "provenance": {
-        "summary": "Report comments labelled 2026-11-23; factual values from the public CSV export.",
+        "summary": "Report comments labelled 2026-12-21; factual values from the public CSV export.",
         "areas": "Specific Area Results; each row retains its actual date and original species/group labels."
       },
       "summary": {
-        "allDucks": 515456,
-        "mallardCount": 209307,
-        "areaCount": 20,
+        "allDucks": 647905,
+        "mallardCount": 368493,
+        "areaCount": 17,
         "previousAllDucks": null,
         "previousMallardCount": null
       },
       "comparisons": {
         "basis": "Agency-reported comparisons for surveyed areas, not week-over-week changes.",
         "fiveYearAverage": {
-          "allDucks": 666254,
-          "mallardCount": 343484,
-          "allDucksPercentChange": -22.6,
-          "mallardPercentChange": -39.1
+          "allDucks": 599659,
+          "mallardCount": 457351,
+          "allDucksPercentChange": 8,
+          "mallardPercentChange": -19.4
         },
         "twentyYearAverage": {
-          "allDucks": 703224,
-          "mallardCount": 431729,
-          "allDucksPercentChange": -26.7,
-          "mallardPercentChange": -51.5
+          "allDucks": 526772,
+          "mallardCount": 429984,
+          "allDucksPercentChange": 23,
+          "mallardPercentChange": -14.3
         }
       },
       "areas": [
         {
           "name": "BK Leach CA",
-          "date": "2026-11-23",
-          "allDucks": 6305,
-          "mallardCount": 2210,
+          "date": "2026-12-21",
+          "allDucks": 6727,
+          "mallardCount": 2000,
           "counts": {
-            "gadwall": 1260,
-            "mallard": 2210,
-            "mixedDabblers": 900,
-            "mixedDivers": 10,
+            "gadwall": 2350,
+            "mallard": 2000,
+            "mixedDabblers": 800,
+            "mixedDivers": 0,
             "mixedDucks": 0,
-            "northernPintail": 630,
+            "northernPintail": 600,
             "ringNeckedDuck": 0,
-            "northernShoveler": 630,
-            "tealGroup": 315,
-            "wigeonGroup": 300
+            "northernShoveler": 900,
+            "tealGroup": 40,
+            "wigeonGroup": 35
           },
           "surveyGeometry": null,
           "marker": null,
           "speciesComposition": [
             {
               "label": "Gadwalls",
-              "count": 1260
+              "count": 2350
             },
             {
               "label": "Mallards",
-              "count": 2210
+              "count": 2000
             },
             {
               "label": "Mixed Dabblers",
-              "count": 900
+              "count": 800
             },
             {
               "label": "Mixed Divers",
-              "count": 10
+              "count": 0
             },
             {
               "label": "Mixed Ducks",
@@ -116,7 +116,7 @@
             },
             {
               "label": "Pintails",
-              "count": 630
+              "count": 600
             },
             {
               "label": "Ring-Necked Ducks",
@@ -124,23 +124,23 @@
             },
             {
               "label": "Shovelers",
-              "count": 630
+              "count": 900
             },
             {
               "label": "Teal",
-              "count": 315
+              "count": 40
             },
             {
               "label": "Wigeon",
-              "count": 300
+              "count": 35
             }
           ],
-          "canadaGeese": 35,
+          "canadaGeese": 5,
           "snowGeese": 0,
           "otherSpeciesComposition": [
             {
               "label": "Bald Eagles",
-              "count": 5
+              "count": 4
             },
             {
               "label": "Great Blue Herons",
@@ -148,7 +148,7 @@
             },
             {
               "label": "Trumpeter Swans",
-              "count": 4
+              "count": 0
             },
             {
               "label": "Tundra Swans",
@@ -166,35 +166,35 @@
         },
         {
           "name": "Bob Brown CA",
-          "date": "2026-11-23",
-          "allDucks": 34511,
-          "mallardCount": 17134,
+          "date": "2026-12-21",
+          "allDucks": 59682,
+          "mallardCount": 41169,
           "counts": {
-            "gadwall": 2017,
-            "mallard": 17134,
-            "mixedDabblers": 500,
+            "gadwall": 27,
+            "mallard": 41169,
+            "mixedDabblers": 11100,
             "mixedDivers": 0,
             "mixedDucks": 0,
-            "northernPintail": 5036,
-            "ringNeckedDuck": 460,
-            "northernShoveler": 1563,
-            "tealGroup": 5795,
-            "wigeonGroup": 2000
+            "northernPintail": 35,
+            "ringNeckedDuck": 330,
+            "northernShoveler": 516,
+            "tealGroup": 6500,
+            "wigeonGroup": 0
           },
           "surveyGeometry": null,
           "marker": null,
           "speciesComposition": [
             {
               "label": "Gadwalls",
-              "count": 2017
+              "count": 27
             },
             {
               "label": "Mallards",
-              "count": 17134
+              "count": 41169
             },
             {
               "label": "Mixed Dabblers",
-              "count": 500
+              "count": 11100
             },
             {
               "label": "Mixed Divers",
@@ -206,31 +206,31 @@
             },
             {
               "label": "Pintails",
-              "count": 5036
+              "count": 35
             },
             {
               "label": "Ring-Necked Ducks",
-              "count": 460
+              "count": 330
             },
             {
               "label": "Shovelers",
-              "count": 1563
+              "count": 516
             },
             {
               "label": "Teal",
-              "count": 5795
+              "count": 6500
             },
             {
               "label": "Wigeon",
-              "count": 2000
+              "count": 0
             }
           ],
           "canadaGeese": 0,
-          "snowGeese": 0,
+          "snowGeese": 25,
           "otherSpeciesComposition": [
             {
               "label": "Bald Eagles",
-              "count": 3
+              "count": 10
             },
             {
               "label": "Great Blue Herons",
@@ -256,31 +256,31 @@
         },
         {
           "name": "Coon Island CA",
-          "date": "2026-11-23",
-          "allDucks": 6950,
-          "mallardCount": 1940,
+          "date": "2026-12-21",
+          "allDucks": 10400,
+          "mallardCount": 3225,
           "counts": {
-            "gadwall": 1490,
-            "mallard": 1940,
+            "gadwall": 1575,
+            "mallard": 3225,
             "mixedDabblers": 0,
             "mixedDivers": 0,
             "mixedDucks": 0,
-            "northernPintail": 2110,
-            "ringNeckedDuck": 0,
-            "northernShoveler": 250,
-            "tealGroup": 1040,
-            "wigeonGroup": 0
+            "northernPintail": 3075,
+            "ringNeckedDuck": 75,
+            "northernShoveler": 1035,
+            "tealGroup": 950,
+            "wigeonGroup": 315
           },
           "surveyGeometry": null,
           "marker": null,
           "speciesComposition": [
             {
               "label": "Gadwalls",
-              "count": 1490
+              "count": 1575
             },
             {
               "label": "Mallards",
-              "count": 1940
+              "count": 3225
             },
             {
               "label": "Mixed Dabblers",
@@ -296,23 +296,23 @@
             },
             {
               "label": "Pintails",
-              "count": 2110
+              "count": 3075
             },
             {
               "label": "Ring-Necked Ducks",
-              "count": 0
+              "count": 75
             },
             {
               "label": "Shovelers",
-              "count": 250
+              "count": 1035
             },
             {
               "label": "Teal",
-              "count": 1040
+              "count": 950
             },
             {
               "label": "Wigeon",
-              "count": 0
+              "count": 315
             }
           ],
           "canadaGeese": 0,
@@ -324,7 +324,7 @@
             },
             {
               "label": "Great Blue Herons",
-              "count": 2
+              "count": 1
             },
             {
               "label": "Trumpeter Swans",
@@ -346,31 +346,31 @@
         },
         {
           "name": "Duck Creek CA",
-          "date": "2026-11-23",
-          "allDucks": 21350,
-          "mallardCount": 6785,
+          "date": "2026-12-21",
+          "allDucks": 16380,
+          "mallardCount": 4335,
           "counts": {
-            "gadwall": 4645,
-            "mallard": 6785,
+            "gadwall": 2830,
+            "mallard": 4335,
             "mixedDabblers": 0,
             "mixedDivers": 0,
             "mixedDucks": 0,
-            "northernPintail": 1850,
-            "ringNeckedDuck": 4810,
-            "northernShoveler": 1235,
-            "tealGroup": 1920,
-            "wigeonGroup": 95
+            "northernPintail": 3155,
+            "ringNeckedDuck": 4305,
+            "northernShoveler": 1040,
+            "tealGroup": 675,
+            "wigeonGroup": 0
           },
           "surveyGeometry": null,
           "marker": null,
           "speciesComposition": [
             {
               "label": "Gadwalls",
-              "count": 4645
+              "count": 2830
             },
             {
               "label": "Mallards",
-              "count": 6785
+              "count": 4335
             },
             {
               "label": "Mixed Dabblers",
@@ -386,35 +386,35 @@
             },
             {
               "label": "Pintails",
-              "count": 1850
+              "count": 3155
             },
             {
               "label": "Ring-Necked Ducks",
-              "count": 4810
+              "count": 4305
             },
             {
               "label": "Shovelers",
-              "count": 1235
+              "count": 1040
             },
             {
               "label": "Teal",
-              "count": 1920
+              "count": 675
             },
             {
               "label": "Wigeon",
-              "count": 95
+              "count": 0
             }
           ],
-          "canadaGeese": 5,
-          "snowGeese": 0,
+          "canadaGeese": 0,
+          "snowGeese": 3250,
           "otherSpeciesComposition": [
             {
               "label": "Bald Eagles",
-              "count": 31
+              "count": 17
             },
             {
               "label": "Great Blue Herons",
-              "count": 6
+              "count": 10
             },
             {
               "label": "Trumpeter Swans",
@@ -430,37 +430,37 @@
             },
             {
               "label": "White Fonted Geese",
-              "count": 2800
+              "count": 1070
             }
           ]
         },
         {
           "name": "Eagle Bluffs CA",
-          "date": "2026-11-23",
-          "allDucks": 1500,
-          "mallardCount": 450,
+          "date": "2026-12-21",
+          "allDucks": 12500,
+          "mallardCount": 6750,
           "counts": {
-            "gadwall": 500,
-            "mallard": 450,
+            "gadwall": 1650,
+            "mallard": 6750,
             "mixedDabblers": 0,
             "mixedDivers": 0,
             "mixedDucks": 0,
-            "northernPintail": 250,
-            "ringNeckedDuck": 0,
-            "northernShoveler": 0,
-            "tealGroup": 300,
-            "wigeonGroup": 0
+            "northernPintail": 800,
+            "ringNeckedDuck": 300,
+            "northernShoveler": 400,
+            "tealGroup": 2450,
+            "wigeonGroup": 150
           },
           "surveyGeometry": null,
           "marker": null,
           "speciesComposition": [
             {
               "label": "Gadwalls",
-              "count": 500
+              "count": 1650
             },
             {
               "label": "Mallards",
-              "count": 450
+              "count": 6750
             },
             {
               "label": "Mixed Dabblers",
@@ -476,23 +476,23 @@
             },
             {
               "label": "Pintails",
-              "count": 250
+              "count": 800
             },
             {
               "label": "Ring-Necked Ducks",
-              "count": 0
-            },
-            {
-              "label": "Shovelers",
-              "count": 0
-            },
-            {
-              "label": "Teal",
               "count": 300
             },
             {
+              "label": "Shovelers",
+              "count": 400
+            },
+            {
+              "label": "Teal",
+              "count": 2450
+            },
+            {
               "label": "Wigeon",
-              "count": 0
+              "count": 150
             }
           ],
           "canadaGeese": 0,
@@ -526,31 +526,31 @@
         },
         {
           "name": "Fountain Grove CA",
-          "date": "2026-11-23",
-          "allDucks": 45000,
-          "mallardCount": 22500,
+          "date": "2026-12-21",
+          "allDucks": 120000,
+          "mallardCount": 78000,
           "counts": {
-            "gadwall": 1350,
-            "mallard": 22500,
+            "gadwall": 3600,
+            "mallard": 78000,
             "mixedDabblers": 0,
             "mixedDivers": 0,
             "mixedDucks": 0,
-            "northernPintail": 9000,
+            "northernPintail": 12000,
             "ringNeckedDuck": 0,
-            "northernShoveler": 900,
-            "tealGroup": 9000,
-            "wigeonGroup": 1350
+            "northernShoveler": 1200,
+            "tealGroup": 24000,
+            "wigeonGroup": 1200
           },
           "surveyGeometry": null,
           "marker": null,
           "speciesComposition": [
             {
               "label": "Gadwalls",
-              "count": 1350
+              "count": 3600
             },
             {
               "label": "Mallards",
-              "count": 22500
+              "count": 78000
             },
             {
               "label": "Mixed Dabblers",
@@ -566,7 +566,7 @@
             },
             {
               "label": "Pintails",
-              "count": 9000
+              "count": 12000
             },
             {
               "label": "Ring-Necked Ducks",
@@ -574,23 +574,23 @@
             },
             {
               "label": "Shovelers",
-              "count": 900
+              "count": 1200
             },
             {
               "label": "Teal",
-              "count": 9000
+              "count": 24000
             },
             {
               "label": "Wigeon",
-              "count": 1350
+              "count": 1200
             }
           ],
-          "canadaGeese": 500,
-          "snowGeese": 1500,
+          "canadaGeese": 750,
+          "snowGeese": 30000,
           "otherSpeciesComposition": [
             {
               "label": "Bald Eagles",
-              "count": 4
+              "count": 36
             },
             {
               "label": "Great Blue Herons",
@@ -598,7 +598,7 @@
             },
             {
               "label": "Trumpeter Swans",
-              "count": 25
+              "count": 35
             },
             {
               "label": "Tundra Swans",
@@ -610,25 +610,25 @@
             },
             {
               "label": "White Fonted Geese",
-              "count": 450
+              "count": 22000
             }
           ]
         },
         {
           "name": "Four Rivers CA",
-          "date": "2026-11-23",
-          "allDucks": 36216,
-          "mallardCount": 1510,
+          "date": "2026-12-21",
+          "allDucks": 63587,
+          "mallardCount": 47692,
           "counts": {
             "gadwall": 0,
-            "mallard": 1510,
-            "mixedDabblers": 34000,
-            "mixedDivers": 200,
+            "mallard": 47692,
+            "mixedDabblers": 12266,
+            "mixedDivers": 317,
             "mixedDucks": 0,
-            "northernPintail": 200,
+            "northernPintail": 127,
             "ringNeckedDuck": 0,
             "northernShoveler": 0,
-            "tealGroup": 300,
+            "tealGroup": 3179,
             "wigeonGroup": 0
           },
           "surveyGeometry": null,
@@ -640,15 +640,15 @@
             },
             {
               "label": "Mallards",
-              "count": 1510
+              "count": 47692
             },
             {
               "label": "Mixed Dabblers",
-              "count": 34000
+              "count": 12266
             },
             {
               "label": "Mixed Divers",
-              "count": 200
+              "count": 317
             },
             {
               "label": "Mixed Ducks",
@@ -656,7 +656,7 @@
             },
             {
               "label": "Pintails",
-              "count": 200
+              "count": 127
             },
             {
               "label": "Ring-Necked Ducks",
@@ -668,15 +668,15 @@
             },
             {
               "label": "Teal",
-              "count": 300
+              "count": 3179
             },
             {
               "label": "Wigeon",
               "count": 0
             }
           ],
-          "canadaGeese": 35,
-          "snowGeese": 0,
+          "canadaGeese": 48,
+          "snowGeese": 1500,
           "otherSpeciesComposition": [
             {
               "label": "Bald Eagles",
@@ -684,7 +684,7 @@
             },
             {
               "label": "Great Blue Herons",
-              "count": 0
+              "count": 3
             },
             {
               "label": "Trumpeter Swans",
@@ -700,25 +700,25 @@
             },
             {
               "label": "White Fonted Geese",
-              "count": 30
+              "count": 20
             }
           ]
         },
         {
           "name": "Grand Pass CA",
-          "date": "2026-11-23",
-          "allDucks": 115000,
-          "mallardCount": 69000,
+          "date": "2026-12-21",
+          "allDucks": 175000,
+          "mallardCount": 105000,
           "counts": {
             "gadwall": 0,
-            "mallard": 69000,
-            "mixedDabblers": 17250,
-            "mixedDivers": 5750,
+            "mallard": 105000,
+            "mixedDabblers": 17500,
+            "mixedDivers": 17500,
             "mixedDucks": 0,
             "northernPintail": 0,
             "ringNeckedDuck": 0,
             "northernShoveler": 0,
-            "tealGroup": 23000,
+            "tealGroup": 35000,
             "wigeonGroup": 0
           },
           "surveyGeometry": null,
@@ -730,15 +730,15 @@
             },
             {
               "label": "Mallards",
-              "count": 69000
+              "count": 105000
             },
             {
               "label": "Mixed Dabblers",
-              "count": 17250
+              "count": 17500
             },
             {
               "label": "Mixed Divers",
-              "count": 5750
+              "count": 17500
             },
             {
               "label": "Mixed Ducks",
@@ -758,7 +758,7 @@
             },
             {
               "label": "Teal",
-              "count": 23000
+              "count": 35000
             },
             {
               "label": "Wigeon",
@@ -770,7 +770,7 @@
           "otherSpeciesComposition": [
             {
               "label": "Bald Eagles",
-              "count": 0
+              "count": 20
             },
             {
               "label": "Great Blue Herons",
@@ -796,31 +796,31 @@
         },
         {
           "name": "Little River CA",
-          "date": "2026-11-23",
-          "allDucks": 3842,
-          "mallardCount": 217,
+          "date": "2026-12-22",
+          "allDucks": 4800,
+          "mallardCount": 225,
           "counts": {
-            "gadwall": 1800,
-            "mallard": 217,
+            "gadwall": 1750,
+            "mallard": 225,
             "mixedDabblers": 0,
             "mixedDivers": 0,
             "mixedDucks": 0,
-            "northernPintail": 5,
+            "northernPintail": 0,
             "ringNeckedDuck": 0,
-            "northernShoveler": 1500,
-            "tealGroup": 250,
-            "wigeonGroup": 40
+            "northernShoveler": 1750,
+            "tealGroup": 800,
+            "wigeonGroup": 225
           },
           "surveyGeometry": null,
           "marker": null,
           "speciesComposition": [
             {
               "label": "Gadwalls",
-              "count": 1800
+              "count": 1750
             },
             {
               "label": "Mallards",
-              "count": 217
+              "count": 225
             },
             {
               "label": "Mixed Dabblers",
@@ -836,7 +836,7 @@
             },
             {
               "label": "Pintails",
-              "count": 5
+              "count": 0
             },
             {
               "label": "Ring-Necked Ducks",
@@ -844,27 +844,27 @@
             },
             {
               "label": "Shovelers",
-              "count": 1500
+              "count": 1750
             },
             {
               "label": "Teal",
-              "count": 250
+              "count": 800
             },
             {
               "label": "Wigeon",
-              "count": 40
+              "count": 225
             }
           ],
           "canadaGeese": 0,
-          "snowGeese": 0,
+          "snowGeese": 3,
           "otherSpeciesComposition": [
             {
               "label": "Bald Eagles",
-              "count": 2
+              "count": 0
             },
             {
               "label": "Great Blue Herons",
-              "count": 5
+              "count": 3
             },
             {
               "label": "Trumpeter Swans",
@@ -880,112 +880,22 @@
             },
             {
               "label": "White Fonted Geese",
-              "count": 45
-            }
-          ]
-        },
-        {
-          "name": "Loess Bluffs NWR",
-          "date": "2026-11-23",
-          "allDucks": 63864,
-          "mallardCount": 21695,
-          "counts": {
-            "gadwall": 5895,
-            "mallard": 21695,
-            "mixedDabblers": 0,
-            "mixedDivers": 0,
-            "mixedDucks": 0,
-            "northernPintail": 16870,
-            "ringNeckedDuck": 11115,
-            "northernShoveler": 1255,
-            "tealGroup": 5890,
-            "wigeonGroup": 65
-          },
-          "surveyGeometry": null,
-          "marker": null,
-          "speciesComposition": [
-            {
-              "label": "Gadwalls",
-              "count": 5895
-            },
-            {
-              "label": "Mallards",
-              "count": 21695
-            },
-            {
-              "label": "Mixed Dabblers",
               "count": 0
-            },
-            {
-              "label": "Mixed Divers",
-              "count": 0
-            },
-            {
-              "label": "Mixed Ducks",
-              "count": 0
-            },
-            {
-              "label": "Pintails",
-              "count": 16870
-            },
-            {
-              "label": "Ring-Necked Ducks",
-              "count": 11115
-            },
-            {
-              "label": "Shovelers",
-              "count": 1255
-            },
-            {
-              "label": "Teal",
-              "count": 5890
-            },
-            {
-              "label": "Wigeon",
-              "count": 65
-            }
-          ],
-          "canadaGeese": 730,
-          "snowGeese": 2930,
-          "otherSpeciesComposition": [
-            {
-              "label": "Bald Eagles",
-              "count": 32
-            },
-            {
-              "label": "Great Blue Herons",
-              "count": 0
-            },
-            {
-              "label": "Trumpeter Swans",
-              "count": 682
-            },
-            {
-              "label": "Tundra Swans",
-              "count": 0
-            },
-            {
-              "label": "Unidentified Swans",
-              "count": 0
-            },
-            {
-              "label": "White Fonted Geese",
-              "count": 28900
             }
           ]
         },
         {
           "name": "Marais Temps Clair CA",
-          "date": "2026-11-23",
-          "allDucks": 600,
-          "mallardCount": 0,
+          "date": "2026-12-21",
+          "allDucks": 1100,
+          "mallardCount": 20,
           "counts": {
-            "gadwall": 0,
-            "mallard": 0,
-            "mixedDabblers": 600,
+            "gadwall": 15,
+            "mallard": 20,
+            "mixedDabblers": 560,
             "mixedDivers": 0,
             "mixedDucks": 0,
-            "northernPintail": 0,
+            "northernPintail": 505,
             "ringNeckedDuck": 0,
             "northernShoveler": 0,
             "tealGroup": 0,
@@ -996,15 +906,15 @@
           "speciesComposition": [
             {
               "label": "Gadwalls",
-              "count": 0
+              "count": 15
             },
             {
               "label": "Mallards",
-              "count": 0
+              "count": 20
             },
             {
               "label": "Mixed Dabblers",
-              "count": 600
+              "count": 560
             },
             {
               "label": "Mixed Divers",
@@ -1016,7 +926,7 @@
             },
             {
               "label": "Pintails",
-              "count": 0
+              "count": 505
             },
             {
               "label": "Ring-Necked Ducks",
@@ -1044,7 +954,7 @@
             },
             {
               "label": "Great Blue Herons",
-              "count": 3
+              "count": 0
             },
             {
               "label": "Trumpeter Swans",
@@ -1063,107 +973,17 @@
               "count": 0
             }
           ]
-        },
-        {
-          "name": "Mingo NWR",
-          "date": "2026-11-23",
-          "allDucks": 8572,
-          "mallardCount": 5397,
-          "counts": {
-            "gadwall": 2027,
-            "mallard": 5397,
-            "mixedDabblers": 0,
-            "mixedDivers": 0,
-            "mixedDucks": 0,
-            "northernPintail": 75,
-            "ringNeckedDuck": 0,
-            "northernShoveler": 250,
-            "tealGroup": 250,
-            "wigeonGroup": 3
-          },
-          "speciesComposition": [
-            {
-              "label": "Gadwalls",
-              "count": 2027
-            },
-            {
-              "label": "Mallards",
-              "count": 5397
-            },
-            {
-              "label": "Mixed Dabblers",
-              "count": 0
-            },
-            {
-              "label": "Mixed Divers",
-              "count": 0
-            },
-            {
-              "label": "Mixed Ducks",
-              "count": 0
-            },
-            {
-              "label": "Pintails",
-              "count": 75
-            },
-            {
-              "label": "Ring-Necked Ducks",
-              "count": 0
-            },
-            {
-              "label": "Shovelers",
-              "count": 250
-            },
-            {
-              "label": "Teal",
-              "count": 250
-            },
-            {
-              "label": "Wigeon",
-              "count": 3
-            }
-          ],
-          "canadaGeese": 108,
-          "snowGeese": 0,
-          "otherSpeciesComposition": [
-            {
-              "label": "Bald Eagles",
-              "count": 8
-            },
-            {
-              "label": "Great Blue Herons",
-              "count": 0
-            },
-            {
-              "label": "Trumpeter Swans",
-              "count": 0
-            },
-            {
-              "label": "Tundra Swans",
-              "count": 0
-            },
-            {
-              "label": "Unidentified Swans",
-              "count": 0
-            },
-            {
-              "label": "White Fonted Geese",
-              "count": 0
-            }
-          ],
-          "surveyGeometry": null,
-          "marker": null
         },
         {
           "name": "Montrose CA",
-          "date": "2026-11-23",
-          "allDucks": 9800,
-          "mallardCount": 2000,
+          "date": "2026-12-21",
+          "allDucks": 19007,
+          "mallardCount": 5000,
           "counts": {
             "gadwall": 0,
-            "mallard": 2000,
-            "mixedDabblers": 5800,
-            "mixedDivers": 2000,
+            "mallard": 5000,
+            "mixedDabblers": 13000,
+            "mixedDivers": 1000,
             "mixedDucks": 0,
             "northernPintail": 0,
             "ringNeckedDuck": 0,
@@ -1180,15 +1000,15 @@
             },
             {
               "label": "Mallards",
-              "count": 2000
+              "count": 5000
             },
             {
               "label": "Mixed Dabblers",
-              "count": 5800
+              "count": 13000
             },
             {
               "label": "Mixed Divers",
-              "count": 2000
+              "count": 1000
             },
             {
               "label": "Mixed Ducks",
@@ -1215,8 +1035,8 @@
               "count": 0
             }
           ],
-          "canadaGeese": 0,
-          "snowGeese": 0,
+          "canadaGeese": 125,
+          "snowGeese": 8000,
           "otherSpeciesComposition": [
             {
               "label": "Bald Eagles",
@@ -1224,7 +1044,7 @@
             },
             {
               "label": "Great Blue Herons",
-              "count": 3
+              "count": 1
             },
             {
               "label": "Trumpeter Swans",
@@ -1246,199 +1066,19 @@
         },
         {
           "name": "Nodaway Valley CA",
-          "date": "2026-11-23",
-          "allDucks": 38219,
-          "mallardCount": 7644,
+          "date": "2026-12-21",
+          "allDucks": 33220,
+          "mallardCount": 11627,
           "counts": {
-            "gadwall": 7644,
-            "mallard": 7644,
-            "mixedDabblers": 3822,
-            "mixedDivers": 0,
+            "gadwall": 0,
+            "mallard": 11627,
+            "mixedDabblers": 3322,
+            "mixedDivers": 1661,
             "mixedDucks": 0,
-            "northernPintail": 11466,
-            "ringNeckedDuck": 764,
+            "northernPintail": 9966,
+            "ringNeckedDuck": 0,
             "northernShoveler": 0,
-            "tealGroup": 3057,
-            "wigeonGroup": 3822
-          },
-          "surveyGeometry": null,
-          "marker": null,
-          "speciesComposition": [
-            {
-              "label": "Gadwalls",
-              "count": 7644
-            },
-            {
-              "label": "Mallards",
-              "count": 7644
-            },
-            {
-              "label": "Mixed Dabblers",
-              "count": 3822
-            },
-            {
-              "label": "Mixed Divers",
-              "count": 0
-            },
-            {
-              "label": "Mixed Ducks",
-              "count": 0
-            },
-            {
-              "label": "Pintails",
-              "count": 11466
-            },
-            {
-              "label": "Ring-Necked Ducks",
-              "count": 764
-            },
-            {
-              "label": "Shovelers",
-              "count": 0
-            },
-            {
-              "label": "Teal",
-              "count": 3057
-            },
-            {
-              "label": "Wigeon",
-              "count": 3822
-            }
-          ],
-          "canadaGeese": 53,
-          "snowGeese": 0,
-          "otherSpeciesComposition": [
-            {
-              "label": "Bald Eagles",
-              "count": 0
-            },
-            {
-              "label": "Great Blue Herons",
-              "count": 0
-            },
-            {
-              "label": "Trumpeter Swans",
-              "count": 1
-            },
-            {
-              "label": "Tundra Swans",
-              "count": 0
-            },
-            {
-              "label": "Unidentified Swans",
-              "count": 0
-            },
-            {
-              "label": "White Fonted Geese",
-              "count": 0
-            }
-          ]
-        },
-        {
-          "name": "Otter Slough CA",
-          "date": "2026-11-23",
-          "allDucks": 14300,
-          "mallardCount": 2480,
-          "counts": {
-            "gadwall": 2260,
-            "mallard": 2480,
-            "mixedDabblers": 0,
-            "mixedDivers": 0,
-            "mixedDucks": 0,
-            "northernPintail": 5360,
-            "ringNeckedDuck": 300,
-            "northernShoveler": 1740,
-            "tealGroup": 1440,
-            "wigeonGroup": 720
-          },
-          "surveyGeometry": null,
-          "marker": null,
-          "speciesComposition": [
-            {
-              "label": "Gadwalls",
-              "count": 2260
-            },
-            {
-              "label": "Mallards",
-              "count": 2480
-            },
-            {
-              "label": "Mixed Dabblers",
-              "count": 0
-            },
-            {
-              "label": "Mixed Divers",
-              "count": 0
-            },
-            {
-              "label": "Mixed Ducks",
-              "count": 0
-            },
-            {
-              "label": "Pintails",
-              "count": 5360
-            },
-            {
-              "label": "Ring-Necked Ducks",
-              "count": 300
-            },
-            {
-              "label": "Shovelers",
-              "count": 1740
-            },
-            {
-              "label": "Teal",
-              "count": 1440
-            },
-            {
-              "label": "Wigeon",
-              "count": 720
-            }
-          ],
-          "canadaGeese": 65,
-          "snowGeese": 15,
-          "otherSpeciesComposition": [
-            {
-              "label": "Bald Eagles",
-              "count": 2
-            },
-            {
-              "label": "Great Blue Herons",
-              "count": 6
-            },
-            {
-              "label": "Trumpeter Swans",
-              "count": 0
-            },
-            {
-              "label": "Tundra Swans",
-              "count": 0
-            },
-            {
-              "label": "Unidentified Swans",
-              "count": 0
-            },
-            {
-              "label": "White Fonted Geese",
-              "count": 750
-            }
-          ]
-        },
-        {
-          "name": "Schell-Osage CA",
-          "date": "2026-11-23",
-          "allDucks": 7670,
-          "mallardCount": 3300,
-          "counts": {
-            "gadwall": 200,
-            "mallard": 3300,
-            "mixedDabblers": 3200,
-            "mixedDivers": 0,
-            "mixedDucks": 0,
-            "northernPintail": 25,
-            "ringNeckedDuck": 12,
-            "northernShoveler": 25,
-            "tealGroup": 908,
+            "tealGroup": 6644,
             "wigeonGroup": 0
           },
           "surveyGeometry": null,
@@ -1446,15 +1086,105 @@
           "speciesComposition": [
             {
               "label": "Gadwalls",
-              "count": 200
+              "count": 0
             },
             {
               "label": "Mallards",
-              "count": 3300
+              "count": 11627
             },
             {
               "label": "Mixed Dabblers",
+              "count": 3322
+            },
+            {
+              "label": "Mixed Divers",
+              "count": 1661
+            },
+            {
+              "label": "Mixed Ducks",
+              "count": 0
+            },
+            {
+              "label": "Pintails",
+              "count": 9966
+            },
+            {
+              "label": "Ring-Necked Ducks",
+              "count": 0
+            },
+            {
+              "label": "Shovelers",
+              "count": 0
+            },
+            {
+              "label": "Teal",
+              "count": 6644
+            },
+            {
+              "label": "Wigeon",
+              "count": 0
+            }
+          ],
+          "canadaGeese": 110,
+          "snowGeese": 6,
+          "otherSpeciesComposition": [
+            {
+              "label": "Bald Eagles",
+              "count": 22
+            },
+            {
+              "label": "Great Blue Herons",
+              "count": 0
+            },
+            {
+              "label": "Trumpeter Swans",
+              "count": 0
+            },
+            {
+              "label": "Tundra Swans",
+              "count": 0
+            },
+            {
+              "label": "Unidentified Swans",
+              "count": 0
+            },
+            {
+              "label": "White Fonted Geese",
+              "count": 245
+            }
+          ]
+        },
+        {
+          "name": "Otter Slough CA",
+          "date": "2026-12-21",
+          "allDucks": 18475,
+          "mallardCount": 5000,
+          "counts": {
+            "gadwall": 3200,
+            "mallard": 5000,
+            "mixedDabblers": 0,
+            "mixedDivers": 0,
+            "mixedDucks": 0,
+            "northernPintail": 5000,
+            "ringNeckedDuck": 1000,
+            "northernShoveler": 1800,
+            "tealGroup": 1450,
+            "wigeonGroup": 1000
+          },
+          "surveyGeometry": null,
+          "marker": null,
+          "speciesComposition": [
+            {
+              "label": "Gadwalls",
               "count": 3200
+            },
+            {
+              "label": "Mallards",
+              "count": 5000
+            },
+            {
+              "label": "Mixed Dabblers",
+              "count": 0
             },
             {
               "label": "Mixed Divers",
@@ -1466,35 +1196,125 @@
             },
             {
               "label": "Pintails",
-              "count": 25
+              "count": 5000
             },
             {
               "label": "Ring-Necked Ducks",
-              "count": 12
+              "count": 1000
             },
             {
               "label": "Shovelers",
-              "count": 25
+              "count": 1800
             },
             {
               "label": "Teal",
-              "count": 908
+              "count": 1450
+            },
+            {
+              "label": "Wigeon",
+              "count": 1000
+            }
+          ],
+          "canadaGeese": 0,
+          "snowGeese": 22500,
+          "otherSpeciesComposition": [
+            {
+              "label": "Bald Eagles",
+              "count": 2
+            },
+            {
+              "label": "Great Blue Herons",
+              "count": 3
+            },
+            {
+              "label": "Trumpeter Swans",
+              "count": 0
+            },
+            {
+              "label": "Tundra Swans",
+              "count": 0
+            },
+            {
+              "label": "Unidentified Swans",
+              "count": 0
+            },
+            {
+              "label": "White Fonted Geese",
+              "count": 4200
+            }
+          ]
+        },
+        {
+          "name": "Schell-Osage CA",
+          "date": "2026-12-21",
+          "allDucks": 7527,
+          "mallardCount": 2375,
+          "counts": {
+            "gadwall": 0,
+            "mallard": 2375,
+            "mixedDabblers": 4300,
+            "mixedDivers": 100,
+            "mixedDucks": 0,
+            "northernPintail": 0,
+            "ringNeckedDuck": 0,
+            "northernShoveler": 0,
+            "tealGroup": 750,
+            "wigeonGroup": 0
+          },
+          "surveyGeometry": null,
+          "marker": null,
+          "speciesComposition": [
+            {
+              "label": "Gadwalls",
+              "count": 0
+            },
+            {
+              "label": "Mallards",
+              "count": 2375
+            },
+            {
+              "label": "Mixed Dabblers",
+              "count": 4300
+            },
+            {
+              "label": "Mixed Divers",
+              "count": 100
+            },
+            {
+              "label": "Mixed Ducks",
+              "count": 0
+            },
+            {
+              "label": "Pintails",
+              "count": 0
+            },
+            {
+              "label": "Ring-Necked Ducks",
+              "count": 0
+            },
+            {
+              "label": "Shovelers",
+              "count": 0
+            },
+            {
+              "label": "Teal",
+              "count": 750
             },
             {
               "label": "Wigeon",
               "count": 0
             }
           ],
-          "canadaGeese": 411,
-          "snowGeese": 0,
+          "canadaGeese": 187,
+          "snowGeese": 2000,
           "otherSpeciesComposition": [
             {
               "label": "Bald Eagles",
-              "count": 6
+              "count": 5
             },
             {
               "label": "Great Blue Herons",
-              "count": 3
+              "count": 2
             },
             {
               "label": "Trumpeter Swans",
@@ -1516,7 +1336,7 @@
         },
         {
           "name": "Settle's Ford CA",
-          "date": "2026-11-23",
+          "date": "2026-12-21",
           "allDucks": 0,
           "mallardCount": 0,
           "counts": {
@@ -1605,110 +1425,20 @@
           ]
         },
         {
-          "name": "Swan Lake NWR",
-          "date": "2026-11-17",
-          "allDucks": 39257,
-          "mallardCount": 13695,
-          "counts": {
-            "gadwall": 6874,
-            "mallard": 13695,
-            "mixedDabblers": 0,
-            "mixedDivers": 0,
-            "mixedDucks": 0,
-            "northernPintail": 10335,
-            "ringNeckedDuck": 2054,
-            "northernShoveler": 955,
-            "tealGroup": 626,
-            "wigeonGroup": 231
-          },
-          "speciesComposition": [
-            {
-              "label": "Gadwalls",
-              "count": 6874
-            },
-            {
-              "label": "Mallards",
-              "count": 13695
-            },
-            {
-              "label": "Mixed Dabblers",
-              "count": 0
-            },
-            {
-              "label": "Mixed Divers",
-              "count": 0
-            },
-            {
-              "label": "Mixed Ducks",
-              "count": 0
-            },
-            {
-              "label": "Pintails",
-              "count": 10335
-            },
-            {
-              "label": "Ring-Necked Ducks",
-              "count": 2054
-            },
-            {
-              "label": "Shovelers",
-              "count": 955
-            },
-            {
-              "label": "Teal",
-              "count": 626
-            },
-            {
-              "label": "Wigeon",
-              "count": 231
-            }
-          ],
-          "canadaGeese": 0,
-          "snowGeese": 0,
-          "otherSpeciesComposition": [
-            {
-              "label": "Bald Eagles",
-              "count": 6
-            },
-            {
-              "label": "Great Blue Herons",
-              "count": 10
-            },
-            {
-              "label": "Trumpeter Swans",
-              "count": 29
-            },
-            {
-              "label": "Tundra Swans",
-              "count": 0
-            },
-            {
-              "label": "Unidentified Swans",
-              "count": 0
-            },
-            {
-              "label": "White Fonted Geese",
-              "count": 0
-            }
-          ],
-          "surveyGeometry": null,
-          "marker": null
-        },
-        {
           "name": "Ted Shanks CA",
-          "date": "2026-11-23",
-          "allDucks": 60500,
-          "mallardCount": 30250,
+          "date": "2026-12-21",
+          "allDucks": 85000,
+          "mallardCount": 51000,
           "counts": {
-            "gadwall": 6050,
-            "mallard": 30250,
+            "gadwall": 4250,
+            "mallard": 51000,
             "mixedDabblers": 0,
             "mixedDivers": 0,
             "mixedDucks": 0,
-            "northernPintail": 12100,
+            "northernPintail": 8500,
             "ringNeckedDuck": 0,
-            "northernShoveler": 3025,
-            "tealGroup": 6050,
+            "northernShoveler": 4250,
+            "tealGroup": 12750,
             "wigeonGroup": 0
           },
           "surveyGeometry": null,
@@ -1721,11 +1451,11 @@
           "speciesComposition": [
             {
               "label": "Gadwalls",
-              "count": 6050
+              "count": 4250
             },
             {
               "label": "Mallards",
-              "count": 30250
+              "count": 51000
             },
             {
               "label": "Mixed Dabblers",
@@ -1741,7 +1471,7 @@
             },
             {
               "label": "Pintails",
-              "count": 12100
+              "count": 8500
             },
             {
               "label": "Ring-Necked Ducks",
@@ -1749,27 +1479,27 @@
             },
             {
               "label": "Shovelers",
-              "count": 3025
+              "count": 4250
             },
             {
               "label": "Teal",
-              "count": 6050
+              "count": 12750
             },
             {
               "label": "Wigeon",
               "count": 0
             }
           ],
-          "canadaGeese": 200,
+          "canadaGeese": 520,
           "snowGeese": 0,
           "otherSpeciesComposition": [
             {
               "label": "Bald Eagles",
-              "count": 6
+              "count": 25
             },
             {
               "label": "Great Blue Herons",
-              "count": 0
+              "count": 4
             },
             {
               "label": "Trumpeter Swans",
@@ -1791,31 +1521,31 @@
         },
         {
           "name": "Ten Mile Pond CA",
-          "date": "2026-11-23",
-          "allDucks": 2000,
-          "mallardCount": 1100,
+          "date": "2026-12-21",
+          "allDucks": 14500,
+          "mallardCount": 5075,
           "counts": {
-            "gadwall": 400,
-            "mallard": 1100,
+            "gadwall": 2900,
+            "mallard": 5075,
             "mixedDabblers": 0,
             "mixedDivers": 0,
             "mixedDucks": 0,
-            "northernPintail": 150,
+            "northernPintail": 3625,
             "ringNeckedDuck": 0,
-            "northernShoveler": 100,
-            "tealGroup": 250,
-            "wigeonGroup": 0
+            "northernShoveler": 725,
+            "tealGroup": 1450,
+            "wigeonGroup": 435
           },
           "surveyGeometry": null,
           "marker": null,
           "speciesComposition": [
             {
               "label": "Gadwalls",
-              "count": 400
+              "count": 2900
             },
             {
               "label": "Mallards",
-              "count": 1100
+              "count": 5075
             },
             {
               "label": "Mixed Dabblers",
@@ -1831,7 +1561,7 @@
             },
             {
               "label": "Pintails",
-              "count": 150
+              "count": 3625
             },
             {
               "label": "Ring-Necked Ducks",
@@ -1839,15 +1569,15 @@
             },
             {
               "label": "Shovelers",
-              "count": 100
+              "count": 725
             },
             {
               "label": "Teal",
-              "count": 250
+              "count": 1450
             },
             {
               "label": "Wigeon",
-              "count": 0
+              "count": 435
             }
           ],
           "canadaGeese": 0,
@@ -1855,11 +1585,11 @@
           "otherSpeciesComposition": [
             {
               "label": "Bald Eagles",
-              "count": 0
+              "count": 5
             },
             {
               "label": "Great Blue Herons",
-              "count": 3
+              "count": 5
             },
             {
               "label": "Trumpeter Swans",
@@ -1882,15 +1612,6 @@
       ],
       "overlaps": [
         {
-          "reportId": "loess-bluffs-2026-11-23",
-          "areaName": "Loess Bluffs NWR",
-          "status": "same-site-different-observation",
-          "allDucks": 63864,
-          "mallardCount": 21695,
-          "observationDate": "2026-11-23",
-          "sourceId": "usfws-loess-bluffs"
-        },
-        {
           "sourceId": "inhs-central-mississippi",
           "areaName": "Ted Shanks CA",
           "possibleSourceArea": "Shanks Refuge",
@@ -1898,8 +1619,8 @@
         }
       ],
       "validation": {
-        "areaAllDucksSum": 515456,
-        "areaMallardSum": 209307,
+        "areaAllDucksSum": 647905,
+        "areaMallardSum": 368493,
         "publishedTotalsMatchAreaSums": true,
         "missingAreaCounts": 0
       },
@@ -1910,7 +1631,7 @@
         "No composite flyway population or hunting-success metric is calculated.",
         "Report date labels the agency survey week; individual area dates are retained separately."
       ],
-      "checkedAt": "2026-12-10T09:56:34.739Z"
+      "checkedAt": "2026-12-23T02:53:02.508Z"
     }
   ]
 }
