@@ -1,4 +1,4 @@
-# Trinity Research LLC — Trinity Guard (v2.3.2)
+# Trinity Research LLC — Trinity Guard (v2.3.3)
 
 > Sub-millisecond runtime policy firewall, behavioral loop & swarm circuit breaker, and offline-verifiable Ed25519 audit recorder for autonomous AI agents (Claude Code, Cursor, Claude Desktop, Codex, Antigravity, MCP servers, and cloud/headless agents).
 
@@ -23,7 +23,7 @@ Pilot Access / Provisioned API Keys: pilots@trinity-research.com
 2. **Tier 2 — Cloud Strict Zero-Egress (`--opaque-only`):** `POST /v1/guard/evaluate-opaque`. Zero tool names, tool arguments, file paths, or prompts leave the customer machine—only locally salted 16-hex HMAC tokens (`st_...`, `ss_...`, and `af_...` mutation fingerprints). Any plaintext field is rejected with `HTTP 422`. Halts runaway single-agent and collective swarm loops and catches duplicate uncertain mutations blindfolded.
 3. **Tier 3 — Self-Hosted VPC Docker:** Full runtime firewall, policy gate, and dashboards deployed inside the customer's own AWS, Azure, GCP, or air-gapped private cloud on standard CPU servers (zero GPUs required).
 
-## Verified Zero-Dependency Thin Client (`trinity-guard` v2.3.2, Node.js 22+)
+## Verified Zero-Dependency Thin Client (`trinity-guard` v2.3.3, Node.js 22+)
 
 Zero `npm install` dependencies. Verify every download against `/downloads/manifest.json` (`sha256`).
 
@@ -76,7 +76,9 @@ node bin/trinity-init.mjs suggest-policy   # 100% local read-only tuning diff fr
 node bin/trinity-init.mjs update           # verifies manifest.json SHA-256; preserves keys, configs & logs
 ```
 
-## Key v2.3.2 Enterprise Controls
+## Key v2.3.3 Enterprise Controls
+
+- **MCP Tool-Poisoning & Schema Rug-Pull Pinning (`v2.3.3`):** Screens upstream MCP `tools/list` descriptions, annotations, and parameter schemas 100% locally (`bin/mcp-schema-guard.mjs`, zero cloud egress, works in both Full Guard and `--opaque-only`) to quarantine `MCP-Tox` hidden directives/stego (`MCP_TOOL_POISONING_GUARD`) and pin clean tool SHA-256 hashes locally (`mcp-schema-pins.json`) to block silent mid-session or upgrade rug-pulls (`MCP_SCHEMA_RUG_PULL`; approve legitimate upgrades via `node bin/trinity-init.mjs approve-mcp-pins`).
 
 - **Collective Swarm Circuit Breaker (`--swarm-id`):** Halts stalled multi-agent swarms collectively while preserving separate per-agent Ed25519 receipt chains and zero false halts on healthy varied parallel engineering swarms.
 - **Exact-Call Single-Use Approval Hashes:** Human `force_ask` approvals bind to `(tenant, session, tool, canonicalArgs, policySha256, mutatingEpoch, taintEpoch)`, consume atomically on single use, reject argument tampering, invalidate immediately on session taint flips, and stamp `humanApprovalHash`, `humanApproverId`, and `humanApprovedAtUtc` into the signed Ed25519 receipt.
