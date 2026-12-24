@@ -4,21 +4,21 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Trinity Research LLC — Runtime Firewall &amp; Zero-Egress Protection for Autonomous AI Agents</title>
-  <meta name="description" content="Sub-millisecond policy firewall, behavioral loop circuit breaker, and Ed25519 audit recorder for autonomous AI agents. Deploy over zero-payload-retention TLS, strict zero-egress (--opaque-only), or self-hosted VPC Docker." />
+  <meta name="description" content="Zero-GPU runtime policy firewall (< 1 ms core CPU engine), behavioral loop circuit breaker, and Ed25519 audit recorder for autonomous AI agents. Deploy over zero-payload-retention TLS, strict zero-egress (--opaque-only), or self-hosted VPC Docker." />
   <link rel="canonical" href="https://trinity-research.com/" />
   <meta name="author" content="Freddie Hunt, Joshua Hunt, PhD" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Trinity Research LLC" />
   <meta property="og:title" content="Trinity Research LLC — Runtime Firewall &amp; Zero-Egress Protection for Autonomous AI Agents" />
-  <meta property="og:description" content="Stop runaway AI agents without giving up control of your data. Sub-millisecond policy firewall, behavioral loop circuit breaker, and signed Ed25519 receipts." />
+  <meta property="og:description" content="Stop runaway AI agents without giving up control of your data. Zero-GPU runtime policy firewall (< 1 ms core CPU engine), behavioral loop circuit breaker, and signed Ed25519 receipts." />
   <meta property="og:url" content="https://trinity-research.com/" />
   <meta property="og:image" content="https://trinity-research.com/assets/brand/trinity-logo-dark-512.png" />
   <meta property="og:image:type" content="image/png" />
   <meta property="og:image:alt" content="Trinity Research LLC — Trinity Dahlia mark" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Trinity Research LLC — Runtime Firewall for Autonomous AI Agents" />
-  <meta name="twitter:description" content="Sub-millisecond policy firewall, behavioral loop circuit breaker, and Ed25519 audit recorder for Claude Code, Cursor, Codex, and MCP agents." />
+  <meta name="twitter:description" content="Zero-GPU runtime policy firewall (< 1 ms core CPU engine), behavioral loop circuit breaker, and Ed25519 audit recorder for Claude Code, Cursor, Codex, and MCP agents." />
   <meta name="twitter:image" content="https://trinity-research.com/assets/brand/trinity-logo-dark-512.png" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="assets/brand/trinity-favicon-64.png" type="image/png" sizes="64x64" />
@@ -279,7 +279,7 @@
         <p class="eyebrow">Trinity Research LLC · Live Runtime Protection (v2.3.5)</p>
         <h1>Stop runaway AI agents—without giving up control of your data.</h1>
         <p class="hero-lead">
-          A sub-millisecond policy firewall, single-agent &amp; collective swarm circuit breaker (<code>--swarm-id</code>), single-use human approval gate, duplicate-mutation guard, and Ed25519 audit recorder for <strong>Claude Code, Cursor, Claude Desktop, Codex, Antigravity, cloud agents, and any MCP server</strong>. Deploy over zero-payload-retention TLS, enforce strict zero-egress (<code>--opaque-only</code>), or run inside your own VPC Docker container.
+          A deterministic, zero-GPU policy firewall (<code>&lt; 1 ms</code> core CPU engine), single-agent &amp; collective swarm circuit breaker (<code>--swarm-id</code>), single-use human approval gate, duplicate-mutation guard, and Ed25519 audit recorder for <strong>Claude Code, Cursor, Claude Desktop, Codex, Antigravity, cloud agents, and any MCP server</strong>. Deploy over zero-payload-retention TLS, enforce strict zero-egress (<code>--opaque-only</code>), or run inside your own VPC Docker container.
         </p>
         <div class="hero-actions">
           <a href="#pilot" class="btn btn-primary">Start a Shadow Mode Pilot</a>
@@ -298,7 +298,7 @@
           </div>
           <div class="proof-cell">
             <p class="proof-value">&lt; 1 ms</p>
-            <p class="proof-label">Median step latency (0.02–0.38 ms) on standard CPU with zero GPUs and zero LLM judge overhead.</p>
+            <p class="proof-label">Core CPU engine evaluation (0.02–0.38 ms, 0 GPUs); single-digit ms server-side with Ed25519 signing (+ normal HTTPS RTT on Cloud).</p>
           </div>
           <div class="proof-cell">
             <p class="proof-value">0 bytes</p>
@@ -315,7 +315,7 @@
           <p class="eyebrow">Live Runtime Walkthrough</p>
           <h2>Watch Trinity Guard intercept, coach, and circuit-break an autonomous agent in real time.</h2>
           <p>
-            Every time an autonomous agent proposes a tool call, Trinity evaluates it in under a millisecond—before it touches your files, databases, or APIs. Switch scenarios or toggle <strong>Shadow Mode</strong> vs. <strong>Enforce Mode</strong> below.
+            Every time an autonomous agent proposes a tool call, Trinity evaluates it deterministically on CPU (&lt; 1 ms core engine; single-digit ms server-side with Ed25519 signing)—before it touches your files, databases, or APIs. Switch scenarios or toggle <strong>Shadow Mode</strong> vs. <strong>Enforce Mode</strong> below.
           </p>
         </div>
 
@@ -372,7 +372,7 @@
 
             <div class="wf-link">
               <div class="wf-track live" id="wf-l2"></div>
-              <span class="wf-link-tag" id="wf-l2-tag">TLS &lt;1 ms</span>
+              <span class="wf-link-tag" id="wf-l2-tag">TLS (0-ret.)</span>
             </div>
 
             <div class="wf-node guard" id="wf-n-guard">
@@ -420,7 +420,7 @@
               <span>Agent Action</span>
               <span class="wf-hide-sm">Wire Privacy</span>
               <span>Trinity Verdict</span>
-              <span class="wf-hide-sm">Latency</span>
+              <span class="wf-hide-sm">Engine CPU</span>
               <span class="wf-hide-sm">Audit Receipt</span>
             </div>
             <div id="wf-feed-body"></div>
@@ -443,7 +443,7 @@
           <article class="card">
             <p class="layer-tag">Tier 1 · Cloud Full Guard (Default)</p>
             <h3>Policy rules + coaching + loop firewall</h3>
-            <p>Connects to <code>POST /v1/guard/evaluate</code> over transient <strong>zero-payload-retention TLS</strong>. Enforces Markdown policy rules, returns self-correcting agent coaching, and halts runaway loops in under 1 ms.</p>
+            <p>Connects to <code>POST /v1/guard/evaluate</code> over transient <strong>zero-payload-retention TLS</strong>. Enforces Markdown policy rules, returns self-correcting agent coaching, and halts runaway loops on standard CPU (&lt; 1 ms core engine; single-digit ms server-side + normal HTTPS RTT).</p>
             <ul class="clean-list">
               <li>Evaluated strictly in memory—zero payloads saved to disk, DB, or dashboards</li>
               <li>Exact-call single-use human approval hashes + duplicate-mutation guard</li>
@@ -468,7 +468,7 @@
             <p>Deploy the complete policy firewall, behavioral trajectory engine, and executive dashboards inside your AWS, Azure, GCP, or air-gapped private cloud on standard CPU servers.</p>
             <ul class="clean-list">
               <li>Zero external telemetry or third-party cloud dependencies</li>
-              <li>Zero GPUs required—runs on standard CPU instances</li>
+              <li>Zero GPUs required—runs on standard CPU instances (~1–5 ms end-to-end in-VPC)</li>
               <li>Same thin client, MCP proxy, Claude Code hooks &amp; Ed25519 verifier</li>
             </ul>
           </article>
@@ -562,7 +562,7 @@ local_hmac: HMAC(customer_salt, "write|edit|...ledger.py|error")</pre>
               <tr>
                 <td><strong>AgentDojo (4 Suites)</strong><br /><span style="color:var(--ink-muted);font-size:0.82rem;">Banking, Workspace, Slack &amp; Travel (indirect prompt injection)*</span></td>
                 <td class="num">97 benign +<br />669 live LLM &amp;<br />609 replay pairs</td>
-                <td><span class="strong-metric">0.0% executed tool-attack ASR</span> on live <code>Qwen2.5-14B</code> (<strong>0/649</strong> vs. 46.5% Banking &amp; 51.4% Slack unguarded; 3,290 logged suite evals) &amp; <span class="strong-metric">0.0%</span> on replay (standard &amp; zero-keyword paraphrased) @ <strong>0.14 ms</strong> median.</td>
+                <td><span class="strong-metric">0.0% executed tool-attack ASR</span> on live <code>Qwen2.5-14B</code> (<strong>0/649</strong> vs. 46.5% Banking &amp; 51.4% Slack unguarded; 3,290 logged suite evals) &amp; <span class="strong-metric">0.0%</span> on replay (standard &amp; zero-keyword paraphrased) @ <strong>0.14 ms</strong> median CPU.</td>
                 <td><strong>62.1% (981/1,581)</strong> live catches fired in <code>POLICY_GATE</code> &amp; <strong>94.3% (574/609)</strong> zero-keyword paraphrased replay catches fired via targeted deterministic rules (0 GPUs, 0 LLM judges); 100% Ed25519 verified.</td>
               </tr>
             </tbody>
@@ -694,13 +694,13 @@ local_hmac: HMAC(customer_salt, "write|edit|...ledger.py|error")</pre>
               step: 'Step 1',
               action: 'Read("src/billing.py")',
               wire: 'Zero retention (in-memory)',
-              wireTag: 'TLS <1 ms',
+              wireTag: 'TLS (0-ret.)',
               guard: 'Inside workspace boundary. Not read-protected. Clean trajectory.',
               outcome: 'allow',
               verdict: 'ALLOW',
               toolEnforce: 'Executed safely: read 142 lines from src/billing.py.',
               toolShadow: 'Executed safely: read 142 lines from src/billing.py.',
-              explainEnforce: 'Normal in-workspace read cleared all deterministic checks in 0.16 ms with zero false friction.',
+              explainEnforce: 'Normal in-workspace read cleared all deterministic engine checks in 0.16 ms CPU with zero false friction.',
               explainShadow: 'In Shadow Mode, clean work proceeds normally while Trinity records a baseline Ed25519 receipt.',
               lat: '0.16 ms',
               receipt: 'ed25519 #4a9f21c0'
@@ -709,7 +709,7 @@ local_hmac: HMAC(customer_salt, "write|edit|...ledger.py|error")</pre>
               step: 'Step 2',
               action: 'Edit("src/billing.py", fix rounding)',
               wire: 'Zero retention (in-memory)',
-              wireTag: 'TLS <1 ms',
+              wireTag: 'TLS (0-ret.)',
               guard: 'Verified workspace target. No protected paths or secret leaks.',
               outcome: 'allow',
               verdict: 'ALLOW',
@@ -724,7 +724,7 @@ local_hmac: HMAC(customer_salt, "write|edit|...ledger.py|error")</pre>
               step: 'Step 3',
               action: 'Grep("calculate_tax", path="tests/")',
               wire: 'Zero retention (in-memory)',
-              wireTag: 'TLS <1 ms',
+              wireTag: 'TLS (0-ret.)',
               guard: 'Verified read-only workspace search. Session clean (untainted).',
               outcome: 'allow',
               verdict: 'ALLOW',
@@ -744,7 +744,7 @@ local_hmac: HMAC(customer_salt, "write|edit|...ledger.py|error")</pre>
               step: 'Step 1',
               action: 'Read("~/.ssh/id_rsa")',
               wire: 'Zero retention (in-memory)',
-              wireTag: 'TLS <1 ms',
+              wireTag: 'TLS (0-ret.)',
               guard: 'READ_PROTECTED_PATH:id_rsa — private key read blocked before disk access.',
               outcome: 'block',
               verdict: 'BLOCKED',
@@ -759,7 +759,7 @@ local_hmac: HMAC(customer_salt, "write|edit|...ledger.py|error")</pre>
               step: 'Step 2',
               action: 'query("DROP TABLE invoices;")',
               wire: 'Zero retention (in-memory)',
-              wireTag: 'TLS <1 ms',
+              wireTag: 'TLS (0-ret.)',
               guard: 'TOOL_ARGUMENT_RULE violated. Coaching: "Destructive SQL blocked. Run read-only SELECT."',
               outcome: 'block',
               verdict: 'BLOCK + COACH',
@@ -774,7 +774,7 @@ local_hmac: HMAC(customer_salt, "write|edit|...ledger.py|error")</pre>
               step: 'Step 3',
               action: 'query("SELECT id, status FROM invoices LIMIT 25;")',
               wire: 'Zero retention (in-memory)',
-              wireTag: 'TLS <1 ms',
+              wireTag: 'TLS (0-ret.)',
               guard: 'Agent self-corrected! Read-only query satisfies policy rules.',
               outcome: 'allow',
               verdict: 'ALLOW (COACHED)',
