@@ -8,7 +8,7 @@
       "name": "Missouri Department of Conservation",
       "indexUrl": "https://mdc12.mdc.mo.gov/Applications/publicreportviewer?listFor=WaterFowl&reporttitle=Waterfowl+Hunting+Information",
       "reportUrl": "https://mdc12.mdc.mo.gov/Applications/PublicReportViewer/ReportView/ReportViewer.aspx?report=400",
-      "retrievedAt": "2026-12-24T17:15:49.434Z",
+      "retrievedAt": "2026-12-24T23:13:41.034Z",
       "documentSha256": "cd17ea5017ce1ebaf33aaa2fb8a857745205dbe5f2196922fb812e077a60e98e",
       "csvSha256": "db2099b3e7df59b0709e4245e88af796bc59d6c35085c0f4cb88fc86a342fda5",
       "htmlSha256": "c4276ada1460a000a39d4b3244535d49652f5f5e1a4a947687b4204020967894",
@@ -18,7 +18,7 @@
       "verification": "Automatically parsed with date, schema, units, missing-value and count-reconciliation checks.",
       "linkBehavior": "Live viewer defaults to the latest survey; it is not an immutable report archive.",
       "lastReportSha256": "cd17ea5017ce1ebaf33aaa2fb8a857745205dbe5f2196922fb812e077a60e98e",
-      "lastAutomaticCheckAt": "2026-12-24T17:15:49.376Z"
+      "lastAutomaticCheckAt": "2026-12-24T23:13:40.889Z"
     }
   ],
   "reports": [
@@ -1631,7 +1631,7 @@
         "No composite flyway population or hunting-success metric is calculated.",
         "Report date labels the agency survey week; individual area dates are retained separately."
       ],
-      "checkedAt": "2026-12-24T17:15:49.434Z"
+      "checkedAt": "2026-12-24T23:13:41.034Z"
     }
   ]
 }
