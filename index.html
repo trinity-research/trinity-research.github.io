@@ -276,7 +276,7 @@
   <main id="top">
     <section class="hero">
       <div class="container">
-        <p class="eyebrow">Trinity Research LLC · Live Runtime Protection (v2.3.4)</p>
+        <p class="eyebrow">Trinity Research LLC · Live Runtime Protection (v2.3.5)</p>
         <h1>Stop runaway AI agents—without giving up control of your data.</h1>
         <p class="hero-lead">
           A sub-millisecond policy firewall, single-agent &amp; collective swarm circuit breaker (<code>--swarm-id</code>), single-use human approval gate, duplicate-mutation guard, and Ed25519 audit recorder for <strong>Claude Code, Cursor, Claude Desktop, Codex, Antigravity, cloud agents, and any MCP server</strong>. Deploy over zero-payload-retention TLS, enforce strict zero-egress (<code>--opaque-only</code>), or run inside your own VPC Docker container.
@@ -435,7 +435,7 @@
           <p class="eyebrow">3 Deployment Tiers · 1 Zero-Dependency Thin Client</p>
           <h2>Pick the exact data boundary your security team requires—per workflow.</h2>
           <p>
-            Install one zero-dependency Node.js 22+ client (<code>trinity-guard</code> v2.3.4) for universal stdio MCP wrapping (Cursor, Claude Desktop, Codex, Antigravity), native Claude Code hooks, or cloud/headless HTTP MCP gateways (<code>bin/trinity-http-gateway.mjs</code> &amp; SDK middleware)—with local MCP tool-poisoning &amp; schema rug-pull pinning—and keep every host updated via one SHA-256-verified command (<code>node bin/trinity-init.mjs update</code>).
+            Install one zero-dependency Node.js 22+ client (<code>trinity-guard</code> v2.3.5) for universal stdio MCP wrapping (Cursor, Claude Desktop, Codex, Antigravity), native Claude Code hooks, or cloud/headless HTTP MCP gateways (<code>bin/trinity-http-gateway.mjs</code> &amp; SDK middleware)—with local MCP tool-poisoning &amp; schema rug-pull pinning—and keep every host updated via one SHA-256-verified command (<code>node bin/trinity-init.mjs update</code>).
           </p>
         </div>
 
@@ -642,7 +642,7 @@ local_hmac: HMAC(customer_salt, "write|edit|...ledger.py|error")</pre>
 
         <div class="pilot-grid">
           <div class="steps-list">
-            <div class="step-item"><div class="step-num">01</div><div><h4>60-Second Thin Client Install (Zero npm Dependencies)</h4><p>Download <code>trinity-guard</code> v2.3.4 from <a href="https://api.trinity-research.com/install" target="_blank" rel="noopener" style="text-decoration:underline;">api.trinity-research.com/install</a> and wrap Cursor, Claude Desktop, Codex, Antigravity, or Claude Code in one command (add <code>--opaque-only</code> for Strict Zero-Egress).</p></div></div>
+            <div class="step-item"><div class="step-num">01</div><div><h4>60-Second Thin Client Install (Zero npm Dependencies)</h4><p>Download <code>trinity-guard</code> v2.3.5 from <a href="https://api.trinity-research.com/install" target="_blank" rel="noopener" style="text-decoration:underline;">api.trinity-research.com/install</a> and wrap Cursor, Claude Desktop, Codex, Antigravity, or Claude Code in one command (add <code>--opaque-only</code> for Strict Zero-Egress).</p></div></div>
             <div class="step-item"><div class="step-num">02</div><div><h4>30-Second Live Self-Test &amp; Private Customer Portal</h4><p>Run <code>node bin/trinity-live-test.mjs</code> to verify policy blocks, 4-step loop halts, and Ed25519 receipts, then track live metrics in <a href="https://api.trinity-research.com/portal" target="_blank" rel="noopener" style="text-decoration:underline;">api.trinity-research.com/portal</a>.</p></div></div>
             <div class="step-item"><div class="step-num">03</div><div><h4>Human-Reviewed Policy Diff &amp; Boardroom PDF Report</h4><p>Run <code>node bin/trinity-init.mjs suggest-policy</code> locally for a read-only <code>GUARDRAILS.md</code> tuning diff (never relaxes security controls) and export a standalone PDF report (<code>report</code>) with zero data uploaded.</p></div></div>
             <div class="step-item"><div class="step-num">04</div><div><h4>1-Command Verified Updates &amp; VPC Upgrade Path</h4><p>Stay current with <code>node bin/trinity-init.mjs update</code> (auto SHA-256 verification; preserves keys, logs &amp; MCP configs) and graduate to Enforce Mode or Self-Hosted VPC Docker when ready.</p></div></div>
